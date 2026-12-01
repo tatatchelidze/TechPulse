@@ -1,0 +1,15 @@
+@use "tokens";
+
+.product-card {
+  @include tokens.card-pad(calc(tokens.$space * 3));
+  border: 1px solid tokens.$brand;
+  border-radius: var(--radius, 12px);
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+  }
+
+  .product-title {
+    font-weight: 700;
+  }
+}

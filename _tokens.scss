@@ -1,0 +1,6 @@
+$brand: #3563eb;
+$space: 8px;
+
+@mixin card-pad($pad: calc($space * 3)) {
+  padding: $pad;
+}
