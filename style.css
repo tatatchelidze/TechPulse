@@ -662,3 +662,43 @@ thead th {
 2 რამ, რაც მე უკეთესად მაქვს:
 1)სტრუქტურული სიმარტივე
 2)მედია ქუერების ლოგიკური ორგანიზება განსაკუთრებით mobile-first მიდგომაში (ai-მ ზედმეტად გაართულა კონტეინერების ზომები და პროპორციები, რამაც შესაძლოა კოდის ზედმეტი დამძიმება გამოიწვიოს).*/
+
+.active {
+  outline: 2px solid #4f46e5;
+}
+
+.featured {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.menu-btn {
+  width: fit-content;
+  padding: calc(var(--space) * 1.2) calc(var(--space) * 2.5);
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  transition:
+    opacity 0.2s ease,
+    transform 0.15s ease;
+}
+
+.menu-btn:hover {
+  opacity: 0.9;
+}
+
+.menu-btn:active {
+  transform: scale(0.98);
+}
+
+.menu {
+  display: none;
+}
+
+.menu.open {
+  display: block;
+}

@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TechPulse</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <header class="navbar">
+    <header class="navbar" id="main-header">
       <h1 class="logo">TechPulse</h1>
       <nav class="nav-links">
         <a href="#">მთავარი</a>
@@ -16,7 +17,8 @@
       </nav>
     </header>
     <main class="store-container">
-      <aside class="sidebar">
+      <button type="button" class="menu-btn">მენიუ</button>
+      <aside class="sidebar menu">
         <h3>კატეგორიები</h3>
         <ul>
           <li><a href="#">ყველა გაჯეტი</a></li>
@@ -25,6 +27,10 @@
           <li><a href="#">აქსესუარები</a></li>
         </ul>
       </aside>
+      <div class="search-box">
+        <input type="text" id="search-input" placeholder="მოძებნე გაჯეტი..." />
+        <p id="search-output"></p>
+      </div>
       <section class="catalog">
         <h2>პოპულარული გაჯეტები</h2>
         <div class="product-grid">
