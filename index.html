@@ -15,6 +15,7 @@
         <a href="#">პროდუქტები</a>
         <a href="#">კონტაქტი</a>
       </nav>
+      <span class="status" role="status"></span>
     </header>
     <main class="store-container">
       <button type="button" class="menu-btn">მენიუ</button>
@@ -133,6 +134,17 @@
             </tfoot>
           </table>
         </div>
+      </section>
+      <section class="order-section" aria-label="შეკვეთის ფორმა">
+        <h2>სწრაფი შეკვეთა</h2>
+        <form id="order-form">
+          <label for="order-name">სახელი</label>
+          <input type="text" id="order-name" name="orderName" placeholder="შიყვანე სახელი" />
+          <label for="order-qty">რაოდენობა</label>
+          <input type="number" id="order-qty" name="orderQty" value="1" />
+          <button type="submit" id="order-btn">შეკვეთა</button>
+        </form>
+        <p class="message" role="status"></p>
       </section>
       <section class="animation-demo">
         <h2>ანიმაციების სექცია</h2>
